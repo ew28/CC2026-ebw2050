@@ -1,0 +1,25 @@
+{
+  "name": "cc2026-ebw2050",
+  "version": "1.0.0",
+  "description": "Please use this tempate to create a repository that contains your coursework for Creative Coding this semester. When you are creating a new item in your repository (either notes from a lecture, or a new assignment) please follow these two steps:",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ew28/CC2026-ebw2050.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/ew28/CC2026-ebw2050/issues"
+  },
+  "homepage": "https://github.com/ew28/CC2026-ebw2050#readme",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.3.0"
+  }
+}
