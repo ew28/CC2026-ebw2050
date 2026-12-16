@@ -4,6 +4,15 @@ Course LLM was used for help with Node.js, debugging, and visual refinement.
 
 https://github.com/user-attachments/assets/c301681f-44e5-4fab-bb93-83c6d703fc52
 
+The original plan was mostly completed before I realized it would not be feasible to execute, so I had to pivot at the last minute
+(Please ignore the mess in my apartment)
+
+https://github.com/user-attachments/assets/51ded638-afb4-4a1c-9d90-50ec004765ee
+
+https://github.com/user-attachments/assets/18b47421-bec6-4c73-985f-150665336b54
+
+<img width="374" height="640" alt="IMG_2435 Medium" src="https://github.com/user-attachments/assets/a04eb108-6777-4337-9840-3821bff2f1ed" />
+
 ## Getting Started
 
 Open `index.html` in your web browser and start editing `sketch.js`.
