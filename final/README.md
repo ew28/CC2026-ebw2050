@@ -1,5 +1,7 @@
 # final
 
+Course LLM was used for help with Node.js, debugging, and visual refinement. 
+
 ## Getting Started
 
 Open `index.html` in your web browser and start editing `sketch.js`.
