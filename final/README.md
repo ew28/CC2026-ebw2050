@@ -2,6 +2,11 @@
 
 Course LLM was used for help with Node.js, debugging, and visual refinement. 
 
+
+https://github.com/user-attachments/assets/ef749a55-dad0-4373-b714-b3f081410ffb
+
+
+
 ## Getting Started
 
 Open `index.html` in your web browser and start editing `sketch.js`.
