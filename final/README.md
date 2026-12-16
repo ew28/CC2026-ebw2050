@@ -5,7 +5,8 @@ Course LLM was used for help with Node.js, debugging, and visual refinement.
 https://github.com/user-attachments/assets/c301681f-44e5-4fab-bb93-83c6d703fc52
 
 The original plan was mostly completed before I realized it would not be feasible to execute, so I had to pivot at the last minute
-(Please ignore the mess in my apartment it's in workshop mode it's acc awful rn)
+(Please ignore the mess in my apartment it's in workshop mode it's acc awful rn). Also tried experimenting with p5.brush, but I couldn't
+figure out how to use it with pmapper. It was either p5.brush drawing on the main canvas, or drawing on the pmapper canvas without it.
 
 https://github.com/user-attachments/assets/51ded638-afb4-4a1c-9d90-50ec004765ee
 
