@@ -2,10 +2,7 @@
 
 Course LLM was used for help with Node.js, debugging, and visual refinement. 
 
-
-https://github.com/user-attachments/assets/ef749a55-dad0-4373-b714-b3f081410ffb
-
-
+https://github.com/user-attachments/assets/c301681f-44e5-4fab-bb93-83c6d703fc52
 
 ## Getting Started
 
